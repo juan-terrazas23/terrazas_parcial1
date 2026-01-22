@@ -1,21 +1,21 @@
-import logo from './logo.svg';
+import imagenjp from './imagenjp.jpeg';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
+        <img src={imagenjp} className="App-logo" alt="logo" />
         <p>
-          Edit <code>src/App.js</code> and save to reload.
+          ESTE ES MI HOLA MUNDO - REACT - JUAN PABLO TERRAZAS
         </p>
         <a
           className="App-link"
-          href="https://reactjs.org"
+          href="https://utd.edu.mx/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
+          VISITAR EL SITI WEB DE LA UTD
         </a>
       </header>
     </div>
